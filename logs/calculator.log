@@ -1,0 +1,15 @@
+2025-10-07 14:25:05,466 - INFO - Logging initialized at: /home/ilan/is601/assignment5/logs/calculator.log
+2025-10-07 14:25:05,467 - INFO - No history file found - starting with empty history
+2025-10-07 14:25:05,467 - INFO - Calculator initialized with configuration
+2025-10-07 14:25:05,467 - INFO - Added observer: LoggingObserver
+2025-10-07 14:25:05,467 - INFO - Added observer: AutoSaveObserver
+2025-10-07 14:25:30,655 - INFO - Set operation: Addition
+2025-10-07 14:25:30,660 - INFO - Calculation performed: Addition (5, 2) = 7
+2025-10-07 14:25:30,740 - INFO - History saved successfully to /home/ilan/is601/assignment5/history/calculator_history.csv
+2025-10-07 14:25:30,740 - INFO - History auto-saved
+2025-10-07 14:26:13,905 - INFO - Set operation: Power
+2025-10-07 14:26:13,905 - INFO - Calculation performed: Power (2, 5) = 32
+2025-10-07 14:26:13,908 - INFO - History saved successfully to /home/ilan/is601/assignment5/history/calculator_history.csv
+2025-10-07 14:26:13,908 - INFO - History auto-saved
+2025-10-07 14:26:21,180 - INFO - History saved successfully to /home/ilan/is601/assignment5/history/calculator_history.csv
+2025-10-07 14:26:28,368 - INFO - History saved successfully to /home/ilan/is601/assignment5/history/calculator_history.csv

@@ -1,0 +1,20 @@
+2025-10-07 14:47:17,849 - INFO - Logging initialized at: /home/ilan/is601/assignment5/test_logs/test_log.log
+2025-10-07 14:47:17,849 - INFO - No history file found - starting with empty history
+2025-10-07 14:47:17,849 - INFO - Calculator initialized with configuration
+2025-10-07 14:47:17,849 - INFO - Added observer: LoggingObserver
+2025-10-07 14:47:17,849 - INFO - Added observer: AutoSaveObserver
+2025-10-07 14:47:17,852 - INFO - Logging initialized at: /home/ilan/is601/assignment5/test_logs/test_log.log
+2025-10-07 14:47:17,852 - INFO - No history file found - starting with empty history
+2025-10-07 14:47:17,852 - INFO - Calculator initialized with configuration
+2025-10-07 14:47:17,852 - INFO - Added observer: LoggingObserver
+2025-10-07 14:47:17,852 - INFO - Added observer: AutoSaveObserver
+2025-10-07 14:47:17,857 - INFO - Empty history saved
+2025-10-07 14:47:17,860 - INFO - Logging initialized at: /home/ilan/is601/assignment5/test_logs/test_log.log
+2025-10-07 14:47:17,862 - INFO - Loaded empty history file
+2025-10-07 14:47:17,863 - INFO - Calculator initialized with configuration
+2025-10-07 14:47:17,863 - INFO - Added observer: LoggingObserver
+2025-10-07 14:47:17,863 - INFO - Added observer: AutoSaveObserver
+2025-10-07 14:47:17,863 - INFO - Set operation: Addition
+2025-10-07 14:47:17,863 - INFO - Calculation performed: Addition (2, 3) = 5
+2025-10-07 14:47:17,865 - INFO - History saved successfully to /home/ilan/is601/assignment5/test_history/test_history.csv
+2025-10-07 14:47:17,910 - INFO - History auto-saved
